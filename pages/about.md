@@ -4,6 +4,13 @@ title: About
 permalink: /about/
 ---
 
+> **This website is still under construction**
+
+This is a small personal website I built to showcase personal projects, events I take part in, and my resume.
+
+Built with Jekyll and 
+
+
 This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
 
 {{ site.time }}
