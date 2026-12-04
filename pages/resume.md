@@ -4,5 +4,4 @@ title: Resume
 permalink: /resume/
 ---
 
-# Bonjour
-je suis le resume
+<object data="../assets/resume_fr.pdf" type="application/pdf" width=1000 height=1500>
