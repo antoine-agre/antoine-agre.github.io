@@ -1,8 +1,7 @@
 ---
-layout: page
+layout: blog
 title: Projects
 permalink: /projects/
 ---
 
-# Bonjour
-je suis le resume
+I will publish blog posts here about projects I work on.
